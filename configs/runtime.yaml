@@ -1,0 +1,12 @@
+monitoring:
+  interval_seconds: 2
+  poll_during_idle_only: true
+switching:
+  cooldown_seconds: 5
+  hysteresis_improvement: 0.10
+  emergency_thermal: critical
+policy:
+  default: hcp_pareto
+  fallback: rule
+  energy_budget_fraction: 0.10
+  minimum_quality: 0.0

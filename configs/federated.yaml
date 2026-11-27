@@ -1,0 +1,5 @@
+federated:
+  enabled: false
+  strategy: fedavg
+  upload_raw_device_records: false
+  differential_privacy: false

@@ -1,0 +1,4 @@
+android:
+  offline_inference: true
+  preferred_execution_provider: cpu
+  graceful_cpu_fallback: true

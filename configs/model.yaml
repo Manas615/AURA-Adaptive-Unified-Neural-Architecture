@@ -1,0 +1,18 @@
+model:
+  num_classes: 100
+  max_depth: 12
+  max_channels: 512
+  exit_depths: [3, 6, 9, 12]
+configurations:
+  ultra-light: {depth: 3, width: 64}
+  very-light: {depth: 4, width: 64}
+  light: {depth: 4, width: 128}
+  lightweight: {depth: 5, width: 128}
+  compact: {depth: 6, width: 128}
+  balanced-light: {depth: 6, width: 256}
+  balanced: {depth: 8, width: 256}
+  balanced-plus: {depth: 9, width: 256}
+  high-depth-efficient: {depth: 12, width: 256}
+  wide: {depth: 8, width: 512}
+  high-quality: {depth: 10, width: 512}
+  performance: {depth: 12, width: 512}

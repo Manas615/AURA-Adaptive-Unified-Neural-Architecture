@@ -1,0 +1,6 @@
+simulation:
+  profile: mid_range_android
+  workload: continuous_camera
+  duration_seconds: 120
+  sample_interval_seconds: 1
+  measurement_type: simulated

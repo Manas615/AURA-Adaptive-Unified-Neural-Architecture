@@ -1,0 +1,6 @@
+search:
+  sampler: optuna
+  objectives: [accuracy, latency_ms, peak_memory_mb, energy_j, thermal_delta_c]
+  constraints:
+    memory_violation_probability: 0.01
+    latency_violation_probability: 0.05

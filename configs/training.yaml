@@ -1,0 +1,19 @@
+seed: 17
+model: shared_weight_supernetwork
+data: cifar100
+training:
+  seed: 17
+  batch_size: 128
+  num_workers: 4
+  epochs: 100
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  temperature: 4.0
+  distillation_alpha: 0.5
+  progressive_stages:
+    - {epoch_end: 20, configurations: [performance]}
+    - {epoch_end: 40, configurations: [performance, high-quality, wide]}
+    - {epoch_end: 60, configurations: [performance, high-quality, balanced-plus, balanced]}
+    - {epoch_end: 80, configurations: [performance, balanced-plus, balanced, balanced-light, compact, lightweight]}
+    - {epoch_end: 100, configurations: [performance, high-quality, wide, high-depth-efficient, balanced-plus, balanced, balanced-light, compact, lightweight, light, very-light, ultra-light]}

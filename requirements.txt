@@ -1,0 +1,17 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+Pillow
+PyYAML
+scikit-learn
+onnx
+onnxscript
+onnxruntime
+tensorboard
+pandas
+psutil
+joblib
+pyarrow
+xgboost
+scipy
+

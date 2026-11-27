@@ -1,0 +1,5 @@
+agent:
+  algorithm: ppo
+  alternatives: [a2c, dqn]
+  training_environment: simulated
+  hard_safety_shield: true

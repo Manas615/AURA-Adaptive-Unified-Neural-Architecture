@@ -1,0 +1,7 @@
+# Phase 4 evaluation status
+
+The shared checkpoint was exported into twelve fixed depth/width ONNX graphs and compared with PyTorch on the same seeded input. All twelve passed at `atol=rtol=2e-4`; maximum absolute logit error was below `1.2e-7`. This verifies export parity, not accuracy ranking among the configurations. The detailed machine-generated report is `android_app/app/src/main/assets/models/validation.json`.
+
+No Android hardware, Android SDK, Gradle executable, or ADB device is available in the current environment. Therefore this source project has not been built into an APK, installed, or validated on phones. The bundled runtime targets CPU ONNX Runtime. GPU/NPU providers are marked unsupported in the app. Phase 2 has no trained HCP checkpoint or preprocessing artifact, so Android uses the documented deterministic safety fallback; HCP predictions and cross-device generalization have not been measured.
+
+The Phase 4 app can collect device metadata, run local image inference, switch among the exported subnets between requests, record latency history, and time all configurations on the same selected image. It cannot calculate accuracy without ground-truth labels; energy is also unavailable. No cross-device, thermal, battery, statistical, or baseline result is claimed here. Use `experiments/cross_device_test.py` and `experiments/static_vs_adaptive.py` with collected real, paired phone records to produce those results.

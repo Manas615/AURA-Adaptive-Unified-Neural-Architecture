@@ -1,0 +1,15 @@
+uncertainty:
+  nominal_interval_coverage: 0.95
+  max_constraint_violation_probability: 0.01
+temporal:
+  architectures: [gru, lstm, tcn]
+  horizons_in_samples: [1, 2, 4]
+  window_samples: 16
+  device_group_split: true
+early_exit:
+  minimum_confidence: 0.80
+  maximum_normalized_entropy: 0.50
+  force_deep_on_distribution_shift: true
+controller:
+  require_measured_thermal_training: true
+  report_input_capacity_bonus_as_heuristic: true

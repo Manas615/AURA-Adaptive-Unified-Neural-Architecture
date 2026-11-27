@@ -1,0 +1,7 @@
+device:
+  profile: mid_range_android
+  collect_temperature: true
+  collect_battery: true
+safety:
+  minimum_available_ram_mb: 128
+  maximum_temperature_c: 65

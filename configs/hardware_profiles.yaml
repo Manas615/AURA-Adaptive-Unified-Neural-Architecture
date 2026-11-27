@@ -1,0 +1,7 @@
+benchmark:
+  checkpoint: checkpoints/aura_phase1_best.pt
+  warmup: 10
+  repeats: 50
+selector:
+  constraints: {max_latency: null, max_memory: null, min_accuracy: null, max_energy: null}
+  weights: {inference_latency: 0.35, peak_memory: 0.20, energy_per_inference: 0.15, prediction_accuracy: 0.30}

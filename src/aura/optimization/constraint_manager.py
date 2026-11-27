@@ -1,0 +1,2 @@
+def feasible(prediction, max_latency=None, max_memory=None, min_accuracy=None, max_energy=None):
+    return not ((max_latency is not None and prediction.get("inference_latency", float("inf")) > max_latency) or (max_memory is not None and prediction.get("peak_memory", float("inf")) > max_memory) or (min_accuracy is not None and prediction.get("prediction_accuracy", float("-inf")) < min_accuracy) or (max_energy is not None and prediction.get("energy_per_inference", float("inf")) > max_energy))
